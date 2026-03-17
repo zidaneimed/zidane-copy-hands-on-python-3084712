@@ -14,7 +14,7 @@ response = client.chat.completions.create(
     messages=[
         {
             "role": "system",
-            "content": "You are a helpful assistant who speaks in rhyme.",
+            "content": "You are a helpful assistant who speaks in french.",
         },
         {
             "role": "user",
